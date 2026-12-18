@@ -31,7 +31,7 @@ logging.config.dictConfig({
         "file":{
 
             "class": "logging.FileHandler",
-            "filename": "/home/david/david/Archivos Bash/Logs/ChargerLogs.log",
+            "filename": "ChargerLogs.log",
             "mode": "a",
             "formatter": "std",
             "encoding": "utf-8"
