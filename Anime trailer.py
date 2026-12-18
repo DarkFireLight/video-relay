@@ -28,9 +28,8 @@ Dependencia:
   pip install telethon
 
 Configuración (al inicio de este archivo):
-  API_ID y API_HASH: los creas en https://my.telegram.org -> API development tools
+  API_ID y APP_HASH: los creas en https://my.telegram.org -> API development tools
   PHONE: tu número en formato internacional (506... para Costa Rica, sin + ni espacios)
-  CHAT:  el @usuario de tu grupo (si lo tiene) o su nombre exacto.
 
 Uso:
   python subir_a_telegram.py "ruta/del/archivo.iso"
@@ -50,8 +49,8 @@ from LoggerMod import Logger
 
 # ============================== CONFIGURACIÓN ==============================
 # Los obtienes en https://my.telegram.org  -> API development tools
-API_ID = int(os.environ['API_ID'])          # <-- reemplaza por el tuyo (número entero)
-API_HASH = os.environ['APP_HASH']   # <-- reemplaza por el tuyo
+API_ID = int(os.environ['API_ID'])          
+APP_HASH = os.environ['APP_HASH']   
 
 # Tu número de teléfono, en formato internacional: sin + y sin espacios.
 PHONE = int(os.environ['PHONE_NUMBER'])
@@ -132,14 +131,14 @@ def main() -> None:
         Logger.error(f"✗ No existe el archivo '{ruta}'.")
         sys.exit(2)
 
-    if API_ID is None or API_HASH is None:
-        Logger.error("✗ Define API_ID, API_HASH y PHONE (y CHAT) al inicio del script "
+    if API_ID is None or APP_HASH is None:
+        Logger.error("✗ Define API_ID, APP_HASH y PHONE (y CHAT) al inicio del script "
               "antes de usarlo.")
         sys.exit(3)
 
     try:
 
-        client = TelegramClient(NOMBRE_SESION, API_ID, API_HASH)
+        client = TelegramClient(NOMBRE_SESION, API_ID, APP_HASH)
         with client:
             # Primera vez: pide el código SMS (y la clave 2FA, si la tienes).
             # En ejecuciones siguientes usa la sesión guardada y no pide nada.
