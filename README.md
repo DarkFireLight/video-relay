@@ -96,11 +96,11 @@ The script reads its configuration from **environment variables** (see `set\_env
 
 | Variable | Type | Description |
 | - | - | - |
-| `API\_ID` | int | Your Telegram API ID (from [https://my.telegram.org](https://my.telegram.org/)) |
-| `APP\_HASH` | str | Your Telegram API hash (from [https://my.telegram.org](https://my.telegram.org/)) |
-| `PHONE\_NUMBER` | int | Your phone number in international format, no `+` or spaces (e.g. `506...`) |
-| `CHAT\_ID` | int | ID of the destination group/supergroup |
-| `THREAD\_ID` | int | ID of the thread/topic to post to (or `General`) |
+| `API_ID` | int | Your Telegram API ID (from [https://my.telegram.org](https://my.telegram.org/)) |
+| `APP_HASH` | str | Your Telegram API hash (from [https://my.telegram.org](https://my.telegram.org/)) |
+| `PHONE_NUMBER` | int | Your phone number in international format, no `+` or spaces (e.g. `506...`) |
+| `CHAT_ID` | int | ID of the destination group/supergroup |
+| `THREAD_ID` | int | ID of the thread/topic to post to (or `General`) |
 
 
 ### Getting your Telegram credentials
@@ -109,7 +109,7 @@ The script reads its configuration from **environment variables** (see `set\_env
 
 2. Open **API development tools**.
 
-3. Create an app and copy your `api\_id` and `api\_hash` into `set\_env\_vars`.
+3. Create an app and copy your `api_id` and `api_hash` into `set_env_vars`.
 
 
 ## Usage
