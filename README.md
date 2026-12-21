@@ -32,7 +32,6 @@
 
 ## Demo
 
-<img width="480" height="270" alt="salida" src="https://github.com/user-attachments/assets/8ac0bb42-be4f-4670-a7e0-dbb4b2fe8466" />
 
 
 ## How it works
@@ -114,20 +113,20 @@ The script reads its configuration from **environment variables** (see `set\_env
 
 ## Usage
 
-```
 Step one: activate the virtual environment.
 
+```bash
 source bin/activate
-
+```
 Step two: run the batch file with the list as a parameter.
 
+```bash
 source python `BashDownloader\_V2.6.0.1 lista`
 ```
 
 Behavior:
 
-- ```
-`BashDownloader\_V2.6.0.1 starts downloading and merging all HLS segments into individual videos.`
+- `BashDownloader\_V2.6.0.1 starts downloading and merging all HLS segments into individual videos.`
 
 - `Then if the video file has a higher bitrate, the script transforms it to a h264 video codec using the bitrate especified into the text file (for this example, it is called lista). If not, the video track is copied to the outcoming transformed file, and the audio track re-coded and amplified three times.`
 
@@ -136,7 +135,6 @@ Behavior:
 - `The last process happens in four different threads running in paralell for the whole list of videos taking four videos by turn.`
 
 - `After processing the whole list of m3u8 files, the BashDownloader\_V2.6.0.1 script runs another loop to start uploading the files to the Telegram super group for storage.`
-```
 
 - First it sends the **tag** (a `\#...` string generated from the path) as a text message.
 
