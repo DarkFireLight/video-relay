@@ -122,12 +122,12 @@ source bin/activate
 Step two: run the batch file with the list as a parameter.
 
 ```bash
-source python BashDownloader\_V2.6.0.1 lista
+source python BashDownloader_V2.6.0.1 lista
 ```
 
 Behavior:
 
-- `BashDownloader\_V2.6.0.1 starts downloading and merging all HLS segments into individual videos.`
+- `BashDownloader_V2.6.0.1 starts downloading and merging all HLS segments into individual videos.`
 
 - `Then if the video file has a higher bitrate, the script transforms it to a h264 video codec using the bitrate especified into the text file (for this example, it is called lista). If not, the video track is copied to the outcoming transformed file, and the audio track re-coded and amplified three times.`
 
@@ -145,7 +145,7 @@ Behavior:
 
 - If the path contains a `Latino` segment, it appends `Audio Latino` to the tag.
 
-> \[!WARNING\] **First run:** Telegram will ask for the SMS code (and your 2FA password, if you have one). Afterwards the session is saved in `telegram\_session` and subsequent runs go straight through.
+> \[!WARNING\] **First run:** Telegram will ask for the SMS code (and your 2FA password, if you have one). Afterwards the session is saved in `telegram_session` and subsequent runs go straight through.
 
 
 ## Project structure
