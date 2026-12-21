@@ -32,6 +32,7 @@
 
 ## Demo
 
+<img width="480" height="270" alt="salida" src="https://github.com/user-attachments/assets/d9450541-cc7d-480e-b1af-9f431f40fe64" />
 
 
 ## How it works
@@ -64,11 +65,11 @@
 
 - **ffmpeg**
 
-- A Telegram account with API credentials (`API_ID` / `APP\_HASH`)
+- A Telegram account with API credentials (`API_ID` / `APP_HASH`)
 
-- All communication should pass through a proxy server. Take a look to *[proxy server project](https://github.com/DarkFireLight/Proxy-Server.git).
+- All communication should pass through a proxy server. Take a look to *[proxy server project](https://github.com/DarkFireLight/Proxy-Server.git)*.
 
-- *The Chat_Id and the Thread\_id of the super group chat where all videos will be uploaded to. 
+- The Chat_Id and the Thread_id of the super group chat where all videos will be uploaded to. 
 
 
 
@@ -108,7 +109,7 @@ The script reads its configuration from **environment variables** (see `set_env\
 
 2. Open **API development tools**.
 
-3. Create an app and copy your `api_id` and `api\_hash` into `set\_env\_vars`.
+3. Create an app and copy your `api_id` and `api_hash` into `set_env_vars`.
 
 
 ## Usage
@@ -154,7 +155,7 @@ Behavior:
 | `Anime trailer.py` | Telegram upload script (MTProto/Telethon). |
 | `BashDownloader_V2.6.0.1` | *Main Bash script that orchestrates all video relay phases. Check on Usage section to know how to run it.* |
 | `LoggerMod.py` | Logging module used by the scripts. |
-| `set_env\_vars` | Template of example environment variables. |
+| `set_env_vars` | Template of example environment variables. |
 | `lista` | *Text file containing groups of three lines per video with no blank lines. The first one is the absolute path for the m3u8 file of the HLS stream. The second one is an integer that denotes the bitrate of the outcoming video file. The third one is the absolute path for the final video without mp4 extension. The script makes it for you.* |
 | `LICENSE` | GPL-3.0 license. |
 
