@@ -67,9 +67,9 @@
 
 - A Telegram account with API credentials (`API_ID` / `APP_HASH`)
 
-- All communication should pass through a proxy server. Take a look to *[proxy server project](https://github.com/DarkFireLight/Proxy-Server.git).
+- All communication should pass through a proxy server. Take a look to *[proxy server project](https://github.com/DarkFireLight/Proxy-Server.git)*.
 
-- *The Chat\_Id and the Thread\_id of the super group chat where all videos will be uploaded to. 
+- The Chat\_Id and the Thread\_id of the super group chat where all videos will be uploaded to. 
 
 
 
