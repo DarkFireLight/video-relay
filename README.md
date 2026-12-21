@@ -92,7 +92,7 @@ pip install telethon
 
 ## Configuration
 
-The script reads its configuration from **environment variables** (see `set\_env\_vars`).
+The script reads its configuration from **environment variables** (see `set_env_vars`).
 
 | Variable | Type | Description |
 | - | - | - |
