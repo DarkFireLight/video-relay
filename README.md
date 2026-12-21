@@ -65,7 +65,7 @@
 
 - **ffmpeg**
 
-- A Telegram account with API credentials (`API\_ID` / `APP\_HASH`)
+- A Telegram account with API credentials (`API_ID` / `APP_HASH`)
 
 - All communication should pass through a proxy server. Take a look to *[proxy server project](https://github.com/DarkFireLight/Proxy-Server.git).
 
@@ -153,9 +153,9 @@ Behavior:
 | File | Description |
 | - | - |
 | `Anime trailer.py` | Telegram upload script (MTProto/Telethon). |
-| `BashDownloader\_V2.6.0.1` | *Main Bash script that orchestrates all video relay phases. Check on Usage section to know how to run it.* |
+| `BashDownloader_V2.6.0.1` | *Main Bash script that orchestrates all video relay phases. Check on Usage section to know how to run it.* |
 | `LoggerMod.py` | Logging module used by the scripts. |
-| `set\_env\_vars` | Template of example environment variables. |
+| `set_env_vars` | Template of example environment variables. |
 | `lista` | *Text file containing groups of three lines per video with no blank lines. The first one is the absolute path for the m3u8 file of the HLS stream. The second one is an integer that denotes the bitrate of the outcoming video file. The third one is the absolute path for the final video without mp4 extension. The script makes it for you.* |
 | `LICENSE` | GPL-3.0 license. |
 
@@ -165,7 +165,7 @@ Behavior:
 
 - **`Registro de uploads.txt`** — a file next to the script that every upload appends to (path + tag used). Useful as a history/audit of what has been sent.
 
-- **`telegram\_session`** — the MTProto session created on the first run. **Do not commit it to the repo** (it contains your authenticated state). Add it to `.gitignore`.
+- **`telegram_session`** — the MTProto session created on the first run. **Keep it secret** (it contains your authenticated state).
 
 
 ## Contributing
