@@ -32,6 +32,7 @@
 
 ## Demo
 
+<img width="480" height="270" alt="salida" src="https://github.com/user-attachments/assets/632d5bf3-a675-44c4-af75-1d7a36ad8df4" />
 
 
 ## How it works
