@@ -32,7 +32,6 @@
 
 ## Demo
 
-<img width="480" height="270" alt="salida" src="https://github.com/user-attachments/assets/632d5bf3-a675-44c4-af75-1d7a36ad8df4" />
 
 
 ## How it works
@@ -44,7 +43,7 @@
 └─────────────┘     └───────────────────────┘     └──────────────────────┘  
                                                               │  
                                                               ▼  
-                                    tag (\#hash) + file  
+                                    tag (#hash) + file  
                                     + entry in "Registro de uploads.txt"
 ```
 
@@ -52,7 +51,7 @@
 
 2. The **HLS downloads** are orchestrated (handled by `BashDownloader`).
 
-3. For each file that is ready, a **tag** is generated from the path (e.g. `\#video\_name`) and it is posted to the chat/thread, with the tag landing *before* the file.
+3. For each file that is ready, a **tag** is generated from the path (e.g. `#video_name`) and it is posted to the chat/thread, with the tag landing *before* the file.
 
 4. Every upload is **logged** in a text file next to the script.
 
@@ -65,26 +64,26 @@
 
 - **ffmpeg**
 
-- A Telegram account with API credentials (`API_ID` / `APP_HASH`)
+- A Telegram account with API credentials (`API_ID` / `APP\_HASH`)
 
-- All communication should pass through a proxy server. Take a look to *[proxy server project](https://github.com/DarkFireLight/Proxy-Server.git)*.
+- All communication should pass through a proxy server. Take a look to *[proxy server project](https://github.com/DarkFireLight/Proxy-Server.git).
 
-- The Chat\_Id and the Thread\_id of the super group chat where all videos will be uploaded to. 
+- *The Chat_Id and the Thread\_id of the super group chat where all videos will be uploaded to. 
 
 
 
 ## Installation
 
 ```
-\# 1) Clone the repository  
+# 1) Clone the repository  
 git clone https://github.com/DarkFireLight/video-relay.git  
 cd video-relay  
   
-\# 2) Create a virtual environment (recommended)  
+# 2) Create a virtual environment (recommended)  
 python -m venv .venv  
-source .venv/bin/activate        \# Windows: .venv\\Scripts\\activate  
+source .venv/bin/activate        # Windows: .venv\Scripts\activate  
   
-\# 3) Install dependencies  
+# 3) Install dependencies  
 pip install telethon  
 
 ```
@@ -92,7 +91,7 @@ pip install telethon
 
 ## Configuration
 
-The script reads its configuration from **environment variables** (see `set_env_vars`).
+The script reads its configuration from **environment variables** (see `set_env\_vars`).
 
 | Variable | Type | Description |
 | - | - | - |
@@ -109,7 +108,7 @@ The script reads its configuration from **environment variables** (see `set_env_
 
 2. Open **API development tools**.
 
-3. Create an app and copy your `api_id` and `api_hash` into `set_env_vars`.
+3. Create an app and copy your `api_id` and `api\_hash` into `set\_env\_vars`.
 
 
 ## Usage
@@ -122,7 +121,7 @@ source bin/activate
 Step two: run the batch file with the list as a parameter.
 
 ```bash
-source python BashDownloader_V2.6.0.1 lista
+source python `BashDownloader_V2.6.0.1 lista`
 ```
 
 Behavior:
@@ -135,9 +134,9 @@ Behavior:
 
 - `The last process happens in four different threads running in paralell for the whole list of videos taking four videos by turn.`
 
-- `After processing the whole list of m3u8 files, the BashDownloader\_V2.6.0.1 script runs another loop to start uploading the files to the Telegram super group for storage.`
+- `After processing the whole list of m3u8 files, the BashDownloader_V2.6.0.1 script runs another loop to start uploading the files to the Telegram super group for storage.`
 
-- First it sends the **tag** (a `\#...` string generated from the path) as a text message.
+- First it sends the **tag** (a `#...` string generated from the path) as a text message.
 
 - Then it uploads the **file** within that same thread message.
 
@@ -155,7 +154,7 @@ Behavior:
 | `Anime trailer.py` | Telegram upload script (MTProto/Telethon). |
 | `BashDownloader_V2.6.0.1` | *Main Bash script that orchestrates all video relay phases. Check on Usage section to know how to run it.* |
 | `LoggerMod.py` | Logging module used by the scripts. |
-| `set_env_vars` | Template of example environment variables. |
+| `set_env\_vars` | Template of example environment variables. |
 | `lista` | *Text file containing groups of three lines per video with no blank lines. The first one is the absolute path for the m3u8 file of the HLS stream. The second one is an integer that denotes the bitrate of the outcoming video file. The third one is the absolute path for the final video without mp4 extension. The script makes it for you.* |
 | `LICENSE` | GPL-3.0 license. |
 
