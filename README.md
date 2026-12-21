@@ -122,7 +122,7 @@ source bin/activate
 Step two: run the batch file with the list as a parameter.
 
 ```bash
-source python `BashDownloader\_V2.6.0.1 lista`
+source python BashDownloader\_V2.6.0.1 lista
 ```
 
 Behavior:
